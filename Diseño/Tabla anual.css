@@ -1,0 +1,74 @@
+ul{
+    list-style-type: none;
+    overflow: hidden;
+    background-color: #103f79;
+    margin: 0;
+    padding: 0;
+}
+li{
+float: left;
+}
+li a{
+    display: block;
+    color: #f3b229;
+    padding: 16px;
+    text-decoration: none;
+    text-align: center;
+}
+li a:hover{
+background-color: #0f1e5a;
+}
+h1{
+    font-family: sans-serif;
+}
+table{
+    width: 40%;
+}
+table, th, td{
+    border: 1px solid, white;
+    border-collapse: collapse;
+    
+}
+th{
+    color: white;
+    background-color: #103f79;
+    font-size: 20px;
+}
+td{
+    font-size: 18px;
+    color: white;   
+}
+rd:nth-of-type(30){
+    background-color: #0f1e5a;
+}
+tr:nth-child(odd){
+    background-color: #84A2D8;
+}
+tr:nth-child(even){
+    background-color: #7395D3;
+}
+.lib{
+    background-color: #ffd966;
+}
+.rep{
+    background-color: orange;
+}
+.sud{
+    background-color: #00B0F0;
+}
+.desc{
+    background-color: red;
+}
+tr:nth-child(32){
+    text-align: left;
+    background-color: aqua;
+}
+tr:nth-child(33){
+    text-align: left;
+}
+tr:nth-child(34){
+    text-align: left;
+}
+tr:nth-child(35){
+    text-align: left;
+}
